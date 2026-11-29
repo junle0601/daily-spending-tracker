@@ -1,0 +1,9 @@
+# personal data exports: never commit these
+*.csv
+*backup*.json
+*.xlsx
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
